@@ -16,7 +16,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <?php if (empty($pokemons)): ?>
   <div class="empty-state">
-    <p>Você ainda não cadastrou nenhum pokémon.</p>
+    <p>Você ainda não cadastrou nenhum pokémon!</p>
     <a href="pokemon_create.php" class="btn btn-primary">Cadastrar agora</a>
   </div>
 <?php else: ?>
