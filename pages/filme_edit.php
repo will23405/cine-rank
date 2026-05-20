@@ -102,8 +102,9 @@ require_once __DIR__ . '/../includes/header.php';
         type="number"
         id="nivel"
         name="nivel"
-        min="1"
-        max="100"
+        min="0"
+        max="10"
+        step="0.1"
         value="<?= $nivel ?>"
         required
       />
