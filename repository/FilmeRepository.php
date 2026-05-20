@@ -3,7 +3,7 @@
 require_once __DIR__ . '/../config/database.php';
 require_once __DIR__ . '/../entity/Pokemon.php';
 
-class PokemonRepository {
+class FilmeRepository {
 
     private PDO $pdo;
 
